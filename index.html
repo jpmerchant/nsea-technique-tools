@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSEA Technique Tools</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#1B2325,#e8eeed);--muted:light-dark(#676d70,#a5adaf);--line:light-dark(#E4E7E8,#26302f);--teal:light-dark(#006A5C,#5fd0bf)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:24px max(16px,3vw)}
+h1{font:600 clamp(28px,4vw,40px)/1.1 Oswald,Arial,sans-serif;margin:0 0 8px}
+p{color:var(--muted);max-width:70ch}
+a.card{display:block;max-width:560px;margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
+a.card:hover{border-color:var(--teal)}
+a.card strong{font:600 22px Oswald,Arial,sans-serif;color:var(--teal)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>NSEA technique tools</h1>
+<p>Interactive demos of how stroke technique changes speed and effort, built on SWUM, a physics model of the human body swimming (Nakashima lab, swum.org).</p>
+<a class="card" href="freestyle-dials/"><strong>Freestyle: degrees away from good</strong><br>Slide seven freestyle errors from good technique toward worse, alone or two at a time, and watch the model swimmer swim them.</a>
+</div>
+</body>
+</html>
