@@ -13,10 +13,14 @@ Served with GitHub Pages and embedded on nseaswimteam.com.
   - `index.html`: the page (self-contained; loads the JSON beside it)
   - `tool_data.json`: good technique and every single-error level
   - `pairs/<a>__<b>.json`: each pair of errors at every combination of levels, loaded on demand
+- `butterfly-dials/`: **Butterfly: degrees away from good.** Eight butterfly errors (wide pull,
+  pressing down, short push, hand pause, weak second kick, mistimed kick, too much up and down, high
+  breath), alone or any two combined. The headline number is speed for the same effort. Same file
+  layout as the freestyle tool.
 
 The data comes from SWUM runs of one generic swimmer (1.71 m, 65 kg). It is illustrative, not a
 prediction for any swimmer. The scripts that produce it, the method and the results live in JP's
-NSEA Swim folder (`90 Tools & Apps/SWUM/claude-engine/freestyle-error-dials/`).
+NSEA Swim folder (`90 Tools & Apps/SWUM/claude-engine/`, one folder per tool).
 
 ## Embedding
 
@@ -25,3 +29,4 @@ NSEA Swim folder (`90 Tools & Apps/SWUM/claude-engine/freestyle-error-dials/`).
             title="Freestyle: degrees away from good"></iframe>
 
 Link straight to one error or pair with a hash, e.g. `#short-push` or `#dropped-elbow--kick`.
+The butterfly page embeds the same way from `.../nsea-technique-tools/butterfly-dials/`.
