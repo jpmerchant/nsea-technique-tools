@@ -18,6 +18,10 @@ Served with GitHub Pages and embedded on nseaswimteam.com.
   breath), alone or any two combined. The headline number is speed for the same effort. Same file
   layout as the freestyle tool.
 
+- `backstroke-dials/`: **Backstroke: degrees away from good.** Eight backstroke errors (surface
+  entry, crossover entry, straight-arm pull, wide push, arm pause, flat body, head up with hips low,
+  knee kick), alone or any two combined. Same headline number and file layout as the butterfly tool.
+
 The data comes from SWUM runs of one generic swimmer (1.71 m, 65 kg). It is illustrative, not a
 prediction for any swimmer. The scripts that produce it, the method and the results live in JP's
 NSEA Swim folder (`90 Tools & Apps/SWUM/claude-engine/`, one folder per tool).
@@ -29,4 +33,5 @@ NSEA Swim folder (`90 Tools & Apps/SWUM/claude-engine/`, one folder per tool).
             title="Freestyle: degrees away from good"></iframe>
 
 Link straight to one error or pair with a hash, e.g. `#short-push` or `#dropped-elbow--kick`.
-The butterfly page embeds the same way from `.../nsea-technique-tools/butterfly-dials/`.
+The butterfly and backstroke pages embed the same way from `.../nsea-technique-tools/butterfly-dials/`
+and `.../nsea-technique-tools/backstroke-dials/`.
